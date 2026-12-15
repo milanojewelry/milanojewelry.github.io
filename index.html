@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milano Jewelry · Joyería en Motril</title>
+<meta name="claude:search" content="Web escaparate de una joyería con tienda física en Motril: promociones, catálogo de joyas de acero 316L con baño PVD y precios, y reservas por WhatsApp para recoger en tienda. Disponible en español e inglés. Estilo romántico en rosa empolvado y vino, con fotos grandes y animaciones suaves.">
+<meta name="description" content="Milano Jewelry, joyería en Calle Milanesa 9, Motril (Granada). Joyas de acero 316L con PVD, resistentes al agua. Promoción 2+1 gratis y anillos desde 14,99 €. Reserva por WhatsApp: 679 063 494.">
+<link rel="icon" href="brand/logo-monograma.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#FBF5F2,#1B1312);--soft:light-dark(#F4E4DF,#2A1E1C);--rose:light-dark(#E7C6BE,#4A302C);
+--ink:light-dark(#2E2220,#F5E9E5);--mute:light-dark(#6B5450,#CDB7B1);--wine:light-dark(#7A3B37,#E9A79D);
+--wine-ink:light-dark(#FFFFFF,#1B1312);--line:light-dark(#E8D6D0,#3B2B28);--card:light-dark(#FFFFFF,#241A18);
+--serif:'Cormorant Garamond',Georgia,serif;--sans:Jost,system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(34px,5vw,52px)}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;font:500 15px var(--sans);text-decoration:none;border:1px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn.fill{background:var(--wine);border-color:var(--wine);color:var(--wine-ink)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
+
+/* cabecera */
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s,padding .3s}
+header.scrolled{border-color:var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;max-width:1240px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.seal{width:46px;height:46px;border-radius:50%;background:#D4A39A;color:#fff;display:grid;place-items:center;font:italic 500 21px var(--serif);flex:none}
+.logo b{font:500 26px var(--serif)}
+nav.main{display:flex;gap:28px;font-size:15px}
+nav.main a{text-decoration:none;position:relative}
+nav.main a::after{content:"";position:absolute;left:0;right:100%;bottom:-4px;height:1px;background:var(--wine);transition:right .3s}
+nav.main a:hover::after{right:0}
+.tools{display:flex;gap:6px;align-items:center}
+.icon{width:44px;height:44px;border-radius:50%;border:0;background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;position:relative}
+.icon:hover{background:var(--soft)}
+.count{position:absolute;top:4px;right:2px;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--wine);color:var(--wine-ink);font-size:11px;line-height:18px;text-align:center;font-weight:600}
+.count.bump{animation:bump .4s}
+@keyframes bump{50%{transform:scale(1.4)}}
+#menuBtn{display:none}
+@media(max-width:860px){nav.main{display:none}#menuBtn{display:grid}nav.main.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line)}nav.main.open a{padding:16px 24px;border-top:1px solid var(--line)}}
+
+/* portada */
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center;padding-top:48px;padding-bottom:72px}
+.hero h1{font-size:clamp(50px,8vw,104px);line-height:.95}
+.hero h1 span{display:block;overflow:hidden}
+.hero h1 span i{display:block;font-style:normal;animation:rise 1.1s cubic-bezier(.2,.7,.1,1) both}
+.hero h1 span:nth-child(2) i{animation-delay:.12s;font-style:italic;color:var(--wine)}
+.hero .lead{font-size:18px;color:var(--mute);max-width:470px;margin:26px 0 32px;animation:fade 1s .5s both}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;animation:fade 1s .7s both}
+.where{display:flex;align-items:center;gap:8px;margin-bottom:22px;font-size:15px;color:var(--mute);animation:fade 1s .2s both}
+.arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px 24px 24px;overflow:hidden;background:var(--rose);animation:fade 1.2s .2s both}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;animation:kb 18s ease-in-out infinite alternate}
+.badge{position:absolute;left:-28px;bottom:48px;background:var(--card);padding:16px 20px;border-radius:18px;box-shadow:0 18px 40px -18px rgba(60,20,20,.35);display:flex;gap:12px;align-items:center;animation:float 6s ease-in-out infinite}
+.badge b{font:500 22px var(--serif);display:block;line-height:1.1}
+.badge small{font-size:13px;color:var(--mute)}
+.spark{position:absolute;color:#C99A6B;animation:tw 3.2s ease-in-out infinite}
+@keyframes rise{from{transform:translateY(105%)}}
+@keyframes fade{from{opacity:0;transform:translateY(18px)}}
+@keyframes kb{to{transform:scale(1.12)}}
+@keyframes float{50%{transform:translateY(-10px)}}
+@keyframes tw{0%,100%{opacity:.2;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:24px}.badge{left:12px}}
+
+/* cinta */
+.tape{background:var(--wine);color:var(--wine-ink);overflow:hidden;padding:16px 0}
+.tape div{display:flex;gap:48px;width:max-content;animation:slide 32s linear infinite;font:italic 400 24px var(--serif);white-space:nowrap}
+.tape span::after{content:"✦";font-style:normal;font-size:14px;margin-left:48px;vertical-align:middle}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+section{padding:96px 0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:40px}
+.head p{color:var(--mute);max-width:440px}
+
+/* ventajas */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.why div{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px}
+.why svg{color:var(--wine);margin-bottom:18px}
+.why h3{font-size:28px;margin-bottom:8px}
+.why p{color:var(--mute)}
+
+/* tienda */
+.shop{background:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 14px var(--sans);cursor:pointer;transition:.25s}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:24px}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.prod h3{font-size:20px}.add{font-size:13px;min-height:40px;left:8px;right:8px;bottom:8px}.prod p{font-size:13px}}
+.prod{display:flex;flex-direction:column;gap:12px;animation:fade .6s both}
+.ph{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:var(--rose)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.1,1)}
+.prod:hover .ph img{transform:scale(1.07)}
+.tag{position:absolute;top:12px;left:12px;background:var(--card);color:var(--ink);font-size:12px;font-weight:500;padding:5px 12px;border-radius:999px}
+.add{position:absolute;left:12px;right:12px;bottom:12px;min-height:46px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font:500 14px var(--sans);cursor:pointer;transform:translateY(130%);transition:transform .4s cubic-bezier(.2,.7,.1,1)}
+.prod:hover .add,.add:focus-visible{transform:none}
+@media(hover:none){.add{transform:none}}
+.prod h3{font-size:24px}
+.prod p{font-size:14px;color:var(--mute)}
+.price{font-weight:500}
+
+/* bloque partido */
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;align-items:center}
+.split .pic{border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:var(--rose)}
+.split .pic img{width:100%;height:118%;object-fit:cover;will-change:transform}
+.split h2{margin-bottom:20px}
+.split p{color:var(--mute);font-size:17px;margin-bottom:16px;max-width:520px}
+.list{list-style:none;padding:0;margin:24px 0 32px;display:grid;gap:12px}
+.list li{display:flex;gap:12px;align-items:flex-start}
+.list svg{color:var(--wine);flex:none;margin-top:3px}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr);gap:36px}.split.rev .pic{order:-1}}
+
+/* lookbook */
+.look{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
+.look figure{margin:0;border-radius:24px;overflow:hidden;position:relative;background:var(--rose)}
+.look img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.look figure:hover img{transform:scale(1.05)}
+.look figcaption{position:absolute;left:16px;bottom:16px;background:var(--card);padding:8px 14px;border-radius:999px;font-size:14px}
+.l1{grid-column:span 5;grid-row:span 2;aspect-ratio:auto}
+.l2{grid-column:span 7;aspect-ratio:16/10}
+.l3{grid-column:span 4;aspect-ratio:1}
+.l4{grid-column:span 3;aspect-ratio:3/4}
+@media(max-width:760px){.look{grid-template-columns:repeat(2,minmax(0,1fr))}.l1{grid-column:span 2;aspect-ratio:4/5}.l2{grid-column:span 2}.l3,.l4{grid-column:span 1;aspect-ratio:3/4}}
+
+/* cita */
+.quote{background:var(--ink);color:var(--bg);text-align:center}
+.quote blockquote{margin:0 auto;max-width:860px;font:italic 400 clamp(28px,4vw,44px)/1.3 var(--serif)}
+.quote p{margin-top:24px;color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
+
+/* visita */
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:44px;display:flex;flex-direction:column;gap:18px}
+.vcard dl{margin:0;display:grid;gap:14px}
+.vcard dt{font-size:13px;color:var(--mute)}
+.vcard dd{margin:0;font-size:18px}
+.vpic{border-radius:28px;overflow:hidden;min-height:360px;position:relative;background:var(--rose)}
+.vpic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){.visit{grid-template-columns:minmax(0,1fr)}.vcard{padding:28px}}
+
+/* club */
+.club{background:var(--rose)}
+.club .wrap{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
+.club form{display:flex;flex-wrap:wrap;gap:10px}
+.club input{min-height:50px;min-width:min(280px,100%);padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:16px var(--sans)}
+
+footer{padding:56px 0 32px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer a{text-decoration:none}
+
+/* bolsa */
+.veil{position:fixed;inset:0;background:rgba(30,15,14,.45);opacity:0;pointer-events:none;transition:opacity .3s;z-index:60}
+.veil.on{opacity:1;pointer-events:auto}
+aside.bag{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--bg);z-index:70;transform:translateX(100%);transition:transform .45s cubic-bezier(.2,.7,.1,1);display:flex;flex-direction:column}
+aside.bag.on{transform:none}
+.bag .top{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
+.bag .top h2{font-size:32px}
+.items{flex:1;overflow:auto;padding:12px 24px;display:flex;flex-direction:column;gap:14px}
+.it{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:14px;align-items:center}
+.it img{width:72px;height:72px;object-fit:cover;border-radius:12px}
+.it b{font:500 19px var(--serif);display:block}
+.qty{display:flex;align-items:center;gap:4px}
+.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:16px}
+.empty{color:var(--mute);padding:40px 0;text-align:center}
+.bag .bottom{padding:20px 24px;border-top:1px solid var(--line);display:grid;gap:12px}
+.bag .bottom small{color:var(--mute);font-size:13px}
+
+.wa{position:fixed;right:20px;bottom:20px;z-index:50;width:60px;height:60px;border-radius:50%;background:#1F8F55;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -10px rgba(0,0,0,.4);text-decoration:none}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #1F8F55;animation:ping 2.4s infinite}
+@keyframes ping{from{transform:scale(1);opacity:.8}to{transform:scale(1.6);opacity:0}}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,140%);background:var(--ink);color:var(--bg);padding:14px 22px;border-radius:999px;z-index:80;transition:transform .4s;font-size:15px}
+.toast.on{transform:translate(-50%,0)}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s cubic-bezier(.2,.7,.1,1),transform 1s cubic-bezier(.2,.7,.1,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+/* v2 */
+.open{display:inline-flex;align-items:center;gap:8px;font-size:15px}
+.open i{width:9px;height:9px;border-radius:50%;background:#2E9B5E;box-shadow:0 0 0 0 rgba(46,155,94,.6);animation:pulse 2s infinite}
+.open.closed i{background:#B5655B;animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(46,155,94,0)}100%{box-shadow:0 0 0 0 rgba(46,155,94,0)}}
+.perk{display:flex;gap:12px;align-items:center;background:var(--card);border:1px dashed var(--wine);border-radius:18px;padding:16px 20px;margin-top:20px;font-size:16px}
+.perk b{color:var(--wine)}
+.quiz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.qbox{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:32px;display:grid;gap:22px}
+.qbox h3{font-size:22px;margin-bottom:10px}
+.qbox .chips{gap:8px}
+.qout{background:var(--soft);border-radius:18px;padding:18px 20px;font-size:15px;color:var(--mute);white-space:pre-line}
+@media(max-width:860px){.quiz{grid-template-columns:minmax(0,1fr)}.qbox{padding:22px}}
+.when{display:flex;flex-wrap:wrap;gap:8px}
+.bag input{min-height:46px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:16px var(--sans);width:100%}
+.bag label{font-size:13px;color:var(--mute)}
+.bubble{position:fixed;right:90px;bottom:30px;z-index:50;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px 18px 4px 18px;padding:12px 16px;font-size:14px;box-shadow:0 14px 30px -14px rgba(0,0,0,.35);max-width:240px;opacity:0;transform:translateY(10px);transition:.4s;pointer-events:none;text-decoration:none}
+.bubble.on{opacity:1;transform:none;pointer-events:auto}
+.bubble b{display:block;font-weight:600}
+.mbar{display:none}
+@media(max-width:700px){.wa,.bubble{display:none}.mbar{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}.mbar a{min-height:50px}body{padding-bottom:76px}.toast{bottom:90px}}
+.btn.wa-btn{background:var(--wine);border-color:var(--wine);color:var(--wine-ink)}
+.logo img{display:block;height:54px;width:auto}footer .logo img{height:96px}
+.lg-d{display:none!important}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lg-l{display:none!important}:root:not([data-theme=light]) .lg-d{display:block!important}}
+:root[data-theme=dark] .lg-l{display:none!important}:root[data-theme=dark] .lg-d{display:block!important}
+.promo big,.stars big,.steps b{font-family:'Bodoni Moda',Georgia,serif;font-weight:400}.hero .chipline b{font-variant-numeric:lining-nums}
+.lang{min-height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 13px var(--sans);cursor:pointer}
+.promos{background:var(--soft);padding:56px 0}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px}
+.promo{border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+.promo.a{background:var(--wine);color:var(--wine-ink)}
+.promo.b{background:var(--card);border:1px solid var(--line)}
+.promo big{font:500 clamp(54px,8vw,84px)/1 var(--serif)}
+.promo .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.promo .row span{border:1px solid currentColor;border-radius:999px;padding:6px 14px;font-size:15px}
+.promo h3{font-size:30px}
+.promo small{opacity:.8;font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:20px;counter-reset:s}
+.steps div{padding:28px;border-top:2px solid var(--wine)}
+.steps b{font:500 64px/1 var(--serif);color:var(--wine);display:block;margin-bottom:10px}
+.steps h3{font-size:26px;margin-bottom:6px}
+.steps p{color:var(--mute)}
+.stars{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.stars big{font:500 72px/1 var(--serif)}
+.stars span{color:#C2873E;font-size:26px;letter-spacing:3px}
+.hours{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;font-size:16px}
+.hours span:nth-child(odd){color:var(--mute)}
+.hero .chipline{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 8px;font-size:14px;margin-bottom:22px;text-decoration:none;animation:fade 1s .2s both}
+.hero .chipline b{background:var(--wine);color:var(--wine-ink);border-radius:999px;padding:3px 10px;font-weight:600}
+
+.ph.pw{background:#F6F1EE}
+.ph.pw img{object-fit:contain;mix-blend-mode:multiply;padding:7%}
+.ph.pw .add{left:auto;right:12px;top:12px;bottom:auto;width:42px;min-height:42px;padding:0;transform:none;font:300 24px/1 var(--sans);background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 14px rgba(46,34,32,.08)}
+.ph.pw .add:hover{background:var(--ink);color:var(--bg)}
+.tones{display:flex;align-items:center;gap:6px;font-size:13px!important;margin-top:6px}
+.tones i{width:12px;height:12px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.12)}
+.tones i.g{background:linear-gradient(135deg,#F3D58A,#C79A3B)}.tones i.s{background:linear-gradient(135deg,#F2F2F2,#A9A9A9);margin-right:4px}
+.prod .pr{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-top:auto}
+.prod .pr .wap{font-size:14px;color:var(--wine);font-weight:500}
+.ask{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:999px;background:var(--wine);color:var(--wine-ink);text-decoration:none;font:500 14px var(--sans);transition:transform .25s,filter .25s}
+.ask:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.more{margin-top:48px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px 28px}
+.more p{font-size:18px;font-family:var(--serif);font-size:24px}
+.qtip{border-left:3px solid var(--wine);padding:6px 0 6px 14px;font-size:15px;color:var(--ink)}
+.qtip b{color:var(--wine);font-weight:500}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.duo figure{margin:0;position:relative;border-radius:28px;overflow:hidden;aspect-ratio:3/4;background:var(--rose)}
+.duo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.1,1)}
+.duo figure:hover img{transform:scale(1.04)}
+.duo figcaption{position:absolute;inset:auto 0 0 0;padding:32px;background:linear-gradient(transparent,rgba(30,14,13,.78));color:#fff;display:grid;gap:4px;justify-items:start}
+.duo h3{font-size:clamp(34px,4vw,52px);color:#fff}
+.duo figcaption p{color:rgba(255,255,255,.88)}
+.duo .btn{border-color:#fff;color:#fff;margin-top:14px}.duo .btn:hover{background:#fff;color:#2E2220}
+.eyebrow{font:500 13px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--wine);margin-bottom:16px}
+.auth{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center;margin-bottom:56px}
+.auth h2{font-size:clamp(36px,5vw,58px)}
+.auth .lead{color:var(--mute);font-size:18px;margin-top:20px}
+.auth figure{margin:0;border-radius:28px;overflow:hidden;aspect-ratio:9/5;position:relative;background:var(--rose)}
+.auth figure img{width:100%;height:100%;object-fit:cover}
+.auth figcaption{position:absolute;left:16px;bottom:16px;background:var(--card);padding:8px 14px;border-radius:999px;font-size:14px}
+.cmpw{overflow-x:auto;margin-top:56px;border-radius:24px;border:1px solid var(--line);background:var(--card)}
+.cmp{width:100%;min-width:560px;border-collapse:collapse}
+.cmp th,.cmp td{padding:18px 22px;text-align:left;border-bottom:1px solid var(--line);font-size:15px;vertical-align:middle}
+.cmp tr:last-child td{border-bottom:0}
+.cmp thead th{font:500 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.cmp td:first-child{font-family:var(--serif);font-size:21px}
+.cmp td:nth-child(2){color:var(--mute)}
+.cmp th:nth-child(3),.cmp td:nth-child(3){background:color-mix(in srgb,var(--rose) 30%,var(--card));font-weight:500}
+.cmp th:nth-child(3){color:var(--wine)}
+.trust{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:36px;align-items:center;justify-content:space-between}
+.trust ul{display:flex;flex-wrap:wrap;gap:10px 28px;list-style:none;margin:0;padding:0;color:var(--mute);font-size:15px}
+.trust li::before{content:"✓";color:var(--wine);margin-right:8px}
+@media(max-width:520px){.ask{font-size:13px;line-height:1.2;padding:0 10px;text-align:center;min-height:44px}.ask svg{display:none}.ph.pw .add{width:36px;min-height:36px;font-size:20px;top:8px;right:8px}.ph .tag{top:8px;left:8px;font-size:11px;padding:4px 9px}}
+@media(max-width:860px){.auth{grid-template-columns:1fr;gap:32px}.duo{grid-template-columns:1fr}.duo figure{aspect-ratio:4/5}}
+.qnote{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--mute);background:color-mix(in srgb,var(--rose) 22%,var(--card));border-radius:16px;padding:14px 16px}
+.qnote svg{color:var(--wine);flex:none;margin-top:1px}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="bar">
+    <a class="logo" href="#inicio" aria-label="Milano Jewelry, inicio"><img class="lg-l" src="brand/logo-milano.svg" alt="Milano Jewelry" height="46"><img class="lg-d" src="brand/logo-milano-claro.svg" alt="" height="46"></a>
+    <nav class="main" id="nav">
+      <a href="#promos" data-t="n1">Promociones</a>
+      <a href="#tienda" data-t="n2">Joyas</a>
+      <a href="#elegir" data-t="n6">Te ayudamos</a>
+      <a href="#calidad" data-t="n3">Calidad</a>
+      <a href="#charms" data-t="n4">Charms</a>
+      <a href="#visitanos" data-t="n5">Visítanos</a>
+    </nav>
+    <div class="tools">
+      <button class="lang" id="lang" aria-label="Change language to English">EN</button>
+      <button class="icon" id="bagBtn" aria-label="Abrir mi reserva"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8z"/><path d="M9 8a3 3 0 016 0"/></svg><span class="count" id="count">0</span></button>
+      <button class="icon" id="menuBtn" aria-label="Abrir menú" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <a class="chipline" href="#promos"><b>2+1</b><span data-t="h0">Llévate 3 y paga 2 en tienda</span></a>
+      <h1><span><i data-t="h1">Diseños que</i></span><span><i data-t="h2">enamoran</i></span></h1>
+      <p class="lead" data-t="h3">Joyas de acero 316L con tecnología PVD en el centro de Motril. Elige aquí, consulta precio al momento por WhatsApp y pruébatela en la tienda.</p>
+      <div class="cta">
+        <a class="btn fill" href="#tienda" data-t="h4">Ver joyas y precios</a>
+        <a class="btn" href="#visitanos" data-t="h5">Cómo llegar</a>
+      </div>
+      <a href="#resenas" style="display:flex;align-items:center;gap:10px;margin-top:28px;text-decoration:none;font-size:15px;animation:fade 1s .9s both"><span style="color:#C2873E;letter-spacing:2px">★★★★★</span><span data-t="h6">4,9 en Google</span></a>
+      <p class="open" id="openHero" style="margin-top:12px;animation:fade 1s 1s both"><i></i><span></span></p>
+    </div>
+    <div style="position:relative">
+      <div class="arch"><img src="img/modelo-rojo.jpg" alt="Modelo con pendientes largos, collar, anillos y pulseras dorados" width="810" height="1080"></div>
+      <div class="badge"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#7A3B37" stroke-width="1.4" aria-hidden="true"><path d="M12 3c3 4 6 7.5 6 11a6 6 0 01-12 0c0-3.5 3-7 6-11z"/></svg><div><b data-t="h7">Resistente al agua</b><small data-t="h8">Acero 316L con PVD</small></div></div>
+      <svg class="spark" style="top:8%;left:-4%" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.5 9.5L24 12l-9.5 2.5L12 24l-2.5-9.5L0 12l9.5-2.5z"/></svg>
+      <svg class="spark" style="top:30%;right:-3%;animation-delay:1.1s" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.5 9.5L24 12l-9.5 2.5L12 24l-2.5-9.5L0 12l9.5-2.5z"/></svg>
+      <svg class="spark" style="bottom:6%;right:12%;animation-delay:2s" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.5 9.5L24 12l-9.5 2.5L12 24l-2.5-9.5L0 12l9.5-2.5z"/></svg>
+    </div>
+  </div>
+</section>
+
+<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+
+<section class="promos" id="promos">
+  <div class="wrap">
+    <div class="head reveal"><h2 data-t="p0">Promociones en tienda</h2><p data-t="p1">Ven a por ellas a Calle Milanesa 9 o resérvalas por WhatsApp.</p></div>
+    <div class="pgrid">
+      <div class="promo a reveal"><big>2+1</big><h3 data-t="p2">Llévate 3 y paga 2</h3><p data-t="p3">Combina pendientes, collares, pulseras y anillos. La tercera joya es gratis.</p><small data-t="p4">Consulta en tienda las joyas que entran en la promoción.</small><a class="btn" href="#tienda" data-cat="Todas" style="align-self:flex-start;margin-top:12px;border-color:currentColor;color:inherit" data-t="pb1">Quiero mi 2+1</a></div>
+      <div class="promo b reveal" style="transition-delay:.12s"><big data-t="p9">14,99 €</big><h3 data-t="p5">Anillos para combinar</h3><div class="row"><span data-t="p6">2 por 20 €</span><span data-t="p7">3 por 30 €</span></div><small data-t="p8" style="margin-top:8px">Precio de un anillo suelto: 14,99 €.</small><a class="btn fill" href="#tienda" data-cat="Anillos" style="align-self:flex-start;margin-top:12px" data-t="pb2">Ver modelos de anillos</a></div>
+    </div>
+    <p class="perk reveal" id="perk"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="color:var(--wine);flex:none"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1.5S10 8 12 8zm0 0c2-4 6-4 6-1.5S14 8 12 8z"/></svg><span><b data-t="pk1">Exclusivo web:</b> <span data-t="pk2">di que vienes de la web y te llevas un detalle de regalo con tu compra.</span></span></p>
+  </div>
+</section>
+
+<section id="elegir">
+  <div class="wrap quiz">
+    <div class="reveal">
+      <p class="eyebrow" data-t="z7">Asesoramiento personal</p><h2 data-t="z0">Tu joya ideal en 30 segundos</h2>
+      <p style="color:var(--mute);font-size:17px;margin-top:18px;max-width:460px" data-t="z1">Contesta 3 preguntas y entra en nuestro WhatsApp. Un asistente te enseña al momento las joyas que encajan contigo, con fotos y precio. ¿Quieres algo más personal o tienes una duda? La dueña te asesora en el mismo chat.</p>
+      <p class="open" id="openQuiz" style="margin-top:22px"><i></i><span></span></p>
+    </div>
+    <div class="qbox reveal">
+      <div><h3 data-t="z2">¿Para quién es?</h3><div class="chips" data-q="who"></div></div>
+      <div><h3 data-t="z3">¿Qué buscas?</h3><div class="chips" data-q="what"></div></div>
+      <div><h3 data-t="z6">¿Dorado o plateado?</h3><div class="chips" data-q="color"></div></div>
+      <p class="qtip" id="qtip"></p>
+      <p class="qout" id="qout"></p>
+      <p class="qnote"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg><span data-t="z8">Primero te responde nuestro asistente virtual con inteligencia artificial: te enseña opciones, fotos y precios al momento. Si quieres algo más personal, la dueña continúa la conversación contigo.</span></p>
+      <a class="btn wa-btn" id="qsend" href="#" target="_blank" rel="noopener" data-t="z5">Recibir mi selección por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="shop" id="tienda" style="background:var(--bg)">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><h2 data-t="s0">Joyas y precios</h2><p style="margin-top:12px" data-t="s1">Pulsa en la joya que te guste: nuestro WhatsApp te manda precio y fotos al momento. Y si quieres algo más personal, te atiende la dueña.</p></div>
+      <div class="chips" id="chips" role="group" aria-label="Filtrar"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section style="background:var(--soft)">
+  <div class="wrap">
+    <div class="head reveal"><h2 data-t="c0">Así de fácil</h2></div>
+    <div class="steps">
+      
+      <div class="reveal"><b>1</b><h3 data-t="c1">Elige</h3><p data-t="c2">Echa un vistazo a las joyas y quédate con tus favoritas.</p></div>
+      <div class="reveal" style="transition-delay:.1s"><b>2</b><h3 data-t="c3">Escríbenos por WhatsApp</h3><p data-t="c4">Nuestro asistente te enseña modelos y precios al momento, sin compromiso y sin tener que hablar con nadie. ¿Prefieres conversar? La dueña te atiende en persona.</p></div>
+      <div class="reveal" style="transition-delay:.2s"><b>3</b><h3 data-t="c5">Ven a la tienda</h3><p data-t="c6">Pruébatela en Calle Milanesa 9 y llévatela con la promoción del momento.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="calidad">
+  <div class="wrap">
+    <div class="auth">
+      <div class="reveal">
+        <p class="eyebrow" data-t="q9">Especialistas en acero 316L y PVD</p>
+        <h2 data-t="q0">La tecnología de la alta relojería, en tus joyas de cada día</h2>
+        <p class="lead" data-t="q1">No todas las joyas doradas son iguales. La bisutería corriente es un metal barato con una capa fina de color que se va con el uso. Nosotros solo trabajamos acero 316L con baño PVD, los materiales que se usan en instrumental médico y en relojes de gama alta.</p>
+      </div>
+      <figure class="reveal" style="transition-delay:.12s"><img loading="lazy" src="img/campana-anillos.jpg" alt="Modelo con anillos dorados de acero con piedras" width="810" height="450"><figcaption data-t="q10">Acero 316L con baño PVD dorado</figcaption></figure>
+    </div>
+    <div class="why">
+      <div class="reveal"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><h3 data-t="q11">Acero de grado quirúrgico</h3><p data-t="q2">El 316L es el acero de los instrumentos médicos y los piercings. No se oxida, no mancha la piel y es apto para la mayoría de pieles sensibles.</p></div>
+      <div class="reveal" style="transition-delay:.12s"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg><h3 data-t="q3">Baño PVD, no un simple chapado</h3><p data-t="q4">El color se deposita al vacío, átomo a átomo, y queda adherido al acero. Es el mismo proceso que usan los relojes de alta gama: el dorado aguanta el roce diario y no se pela.</p></div>
+      <div class="reveal" style="transition-delay:.24s"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 3c3 4 6 7.5 6 11a6 6 0 01-12 0c0-3.5 3-7 6-11z"/><path d="M9 14a3 3 0 003 3"/></svg><h3 data-t="q5">Hechas para tu vida real</h3><p data-t="q6">Mar, piscina, ducha, sudor o perfume. Puedes llevarlas todo el día sin quitártelas.</p></div>
+    </div>
+    <div class="cmpw reveal">
+      <table class="cmp">
+        <thead><tr><th></th><th data-t="t0">Bisutería corriente</th><th data-t="t1">Nuestras joyas</th></tr></thead>
+        <tbody>
+          <tr><td data-t="t2">Material</td><td data-t="t3">Latón o aleaciones baratas</td><td data-t="t4">Acero 316L de grado quirúrgico</td></tr>
+          <tr><td data-t="t5">Color dorado</td><td data-t="t6">Chapado fino que se pela</td><td data-t="t7">Baño PVD de alta resistencia</td></tr>
+          <tr><td data-t="t8">Con agua y sudor</td><td data-t="t9">Se oscurece o se pone verde</td><td data-t="t10">Sigue igual que el primer día</td></tr>
+          <tr><td data-t="t11">Piel sensible</td><td data-t="t12">Puede irritar o dejar marca</td><td data-t="t13">Apta para la mayoría de pieles</td></tr>
+          <tr><td data-t="t14">En el día a día</td><td data-t="t15">Hay que quitársela para todo</td><td data-t="t16">Te la pones y te olvidas</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="trust reveal">
+      <ul><li data-t="t17">4,9 estrellas en Google</li><li data-t="t18">Tienda física en Motril</li><li data-t="t19">Asesoramiento personal</li></ul>
+      <a class="btn wa-link" data-msg="cal" href="#" target="_blank" rel="noopener" data-t="t20">¿Dudas con la piel o el agua? Pregúntanos</a>
+    </div>
+  </div>
+</section>
+
+<section id="agua" style="padding-top:0">
+  <div class="wrap split">
+    <div class="pic reveal"><img data-par src="img/resistente-agua-alto.jpg" alt="Aros dorados y plateados salpicados de agua junto a un brazalete dorado"></div>
+    <div class="reveal">
+      <h2 data-t="w0">Hechas para vivir contigo</h2>
+      <p data-t="w1">Nada de quitarte la joya para ducharte o ir a la playa. El acero 316L con baño PVD está pensado para el día a día de verdad.</p>
+      <ul class="list">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"/></svg><span data-t="w2">No se pone verde ni negra</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"/></svg><span data-t="w3">Aguanta el agua, el sudor y el perfume</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"/></svg><span data-t="w4">Brillo de oro o plata que dura</span></li>
+      </ul>
+      <a class="btn dark" href="#tienda" data-t="w5">Elegir mis joyas</a>
+    </div>
+  </div>
+</section>
+
+<section id="charms" style="background:var(--soft)">
+  <div class="wrap split rev">
+    <div class="reveal">
+      <h2 data-t="k0">Crea tu joya de charms</h2>
+      <p data-t="k1">Cada charm guarda un recuerdo, un símbolo o un momento especial. Elige tus favoritos y monta un collar o una pulsera que no tenga nadie más.</p>
+      <p data-t="k2">Ven a la tienda y te ayudamos a combinarlos, o mándanos una foto de la idea que tienes.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px">
+        <a class="btn fill wa-link" data-msg="k3m" href="#" data-t="k3">Diseñar la mía por WhatsApp</a>
+      </div>
+    </div>
+    <div class="pic reveal"><img data-par src="img/charms-coleccion.jpg" alt="Colección de charms dorados: mariposa, love, fresa, piña, elefante, flor, estrella, mariquita y gota"></div>
+  </div>
+</section>
+
+<section id="looks">
+  <div class="wrap">
+    <div class="head reveal"><h2 data-t="l0">Dentro de la tienda</h2><p data-t="l1">Joyas, gafas de sol y regalos en pleno centro de Motril.</p></div>
+    <div class="look">
+      <figure class="l1 reveal"><img loading="lazy" src="img/modelo-negro.jpg" alt="Modelo con pendientes, collar largo y anillos plateados" style="object-position:50% 20%"><figcaption data-t="l2">Brilla en plata</figcaption></figure>
+      <figure class="l2 reveal"><img loading="lazy" src="img/campana-brazalete.jpg" alt="Brazalete dorado martelé y pulseras rígidas sobre jersey blanco"><figcaption data-t="l3">Brazaletes con carácter</figcaption></figure>
+      <figure class="l3 reveal"><img loading="lazy" src="img/tienda-arcos.jpg" alt="Interior de la tienda con arcos rosas y expositores" style="object-position:50% 70%"><figcaption data-t="l4">Así es por dentro</figcaption></figure>
+      <figure class="l4 reveal"><img loading="lazy" src="img/tienda-luces.jpg" alt="Expositores de pendientes y mesas con joyas"><figcaption data-t="l5">Todo a la vista para probártelo</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="quote" id="resenas">
+  <div class="wrap reveal" style="display:flex;flex-direction:column;align-items:center;gap:20px">
+    <div class="stars"><big data-t="r9">4,9</big><div style="text-align:left"><span>★★★★★</span><p data-t="r0">de 5 en Google, 13 opiniones</p></div></div>
+    <blockquote data-t="r1">Te asesoramos sin prisas para que encuentres la joya o el regalo perfecto.</blockquote>
+    <a class="btn" style="border-color:var(--bg);color:var(--bg)" href="https://www.google.com/maps/place/MILANO+jewelry/@36.7461236,-3.5185285,17z" data-t="r2">Leer las opiniones</a>
+  </div>
+</section>
+
+<section id="visitanos">
+  <div class="wrap">
+    <div class="head reveal"><h2 data-t="v0">Te esperamos en Motril</h2><p data-t="v1">Ven a probarte las joyas y llévate la promo del día.</p></div>
+    <div class="visit">
+      <div class="vcard reveal">
+        <dl>
+          <div><dt data-t="v2">Dirección</dt><dd>Calle Milanesa 9, 18600 Motril (Granada)</dd></div>
+          <div><dt data-t="v3">Teléfono y WhatsApp</dt><dd><a href="tel:+34679063494">679 063 494</a></dd></div>
+          <div><dt data-t="v4">Horario</dt><dd class="hours" id="hours"></dd><p class="open" id="openVisit" style="margin-top:10px"><i></i><span></span></p></div>
+        </dl>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:8px">
+          <a class="btn fill" href="https://www.google.com/maps/dir/?api=1&destination=MILANO+jewelry+Calle+Milanesa+9+Motril" data-t="v5">Cómo llegar</a>
+          <a class="btn wa-link" data-msg="v6m" href="#" data-t="v6">Escríbenos</a>
+          <a class="btn" href="https://www.instagram.com/milano_jewelry_/">Instagram</a>
+        </div>
+      </div>
+      <div class="vpic reveal"><img loading="lazy" src="img/tienda-mostrador.jpg" alt="Interior de la tienda con mostradores rosas llenos de joyas" style="object-position:50% 60%"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Milano Jewelry"><img src="brand/logo-sello.svg" alt="Milano Jewelry, Calle Milanesa 9, Motril" width="96" height="96"></a>
+    <span>Calle Milanesa 9, Motril (Granada) · 679 063 494</span>
+    <span>© <span id="year"></span> Milano Jewelry</span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Contacto rápido"><a class="btn wa-btn wa-link" data-msg="wam" href="#" data-t="m1">WhatsApp</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=MILANO+jewelry+Calle+Milanesa+9+Motril" target="_blank" rel="noopener" data-t="m2">Cómo llegar</a></nav>
+
+<div class="veil" id="veil"></div>
+<aside class="bag" id="bag" aria-label="Mi reserva" aria-hidden="true">
+  <div class="top"><h2 data-t="b0">Mi reserva</h2><button class="icon" id="closeBag" aria-label="Cerrar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="items" id="items"></div>
+  <div class="bottom">
+    <p id="promoHint" style="font-size:14px;color:var(--wine)"></p>
+    <div><label data-t="b3">¿Cuándo vienes a recogerla?</label><div class="when chips" id="bagWhen" style="margin-top:6px"></div></div>
+    <div><label for="bagName" data-t="b4">Tu nombre (para apartarla)</label><input id="bagName" autocomplete="given-name" style="margin-top:6px"></div>
+    <a class="btn fill" id="send" href="#" target="_blank" rel="noopener" data-t="b1">Reservar por WhatsApp</a>
+    <small data-t="b2">Te la guardamos y la recoges en Calle Milanesa 9. Pagas en la tienda.</small>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+/* ====== AJUSTES DE LA TIENDA ======
+   Precios: pon price: 14.99 en cada joya (número) o déjalo sin poner para mostrar "Precio por WhatsApp". */
+const WHATSAPP = '34679063494';
+const HORARIO = [['L','Lunes','Monday','10:00–13:30'],['M-V','Martes a viernes','Tuesday to Friday','10:00–13:30 · 17:00–20:30'],['S','Sábado','Saturday','10:00–14:00'],['D','Domingo','Sunday',null]];
+
+const P = [
+  {id:'anillo-corazon', cat:'Anillos', price:14.99, img:'img/p/anillo-amour.jpg', es:['Anillo sello corazón','Corazón grabado con relieve, un básico con carácter'], en:['Heart signet ring','Engraved heart in relief, a statement basic'], tag:['2 por 20 €','2 for €20']},
+  {id:'pend-corazon', cat:'Pendientes', img:'img/p/pendientes-corazon.jpg', es:['Pendientes doble corazón','Volumen y brillo espejo, favorecen a todas'], en:['Double heart earrings','Puffy shape, mirror shine, flatter everyone'], tag:['Tendencia','Trending']},
+  {id:'collar-corazon', cat:'Collares', img:'img/p/collar-corazon-circonita.jpg', es:['Collar corazón de circonitas','Cadena fina con un corazón que brilla'], en:['Zirconia heart necklace','Fine chain with a sparkling heart'], tag:['Ideal para regalar','Perfect gift']},
+  {id:'pulsera-tenis', cat:'Pulseras', img:'img/p/pulsera-tenis.jpg', es:['Pulsera tenis','Una línea de circonitas: el clásico que nunca falla'], en:['Tennis bracelet','A line of cubic zirconia, the timeless classic'], tag:['Un clásico','A classic']},
+  {id:'anillo-granate', cat:'Anillos', price:14.99, img:'img/p/anillo-granate.jpg', es:['Anillo piedras de color','Circonitas granate que dan luz a la mano'], en:['Coloured stone ring','Garnet-tone zirconia that lights up your hand'], tag:['2 por 20 €','2 for €20']},
+  {id:'pend-aro', cat:'Pendientes', img:'img/p/pendientes-aro-circonita.jpg', es:['Aros con circonita','Aro pequeño con colgante de circonita'], en:['Zirconia drop hoops','Small hoop with a zirconia drop']},
+  {id:'collar-rojo', cat:'Collares', img:'img/p/collar-corazon-rojo.jpg', es:['Collar corazón rojo','Colgante con circonitas de color'], en:['Red heart necklace','Pendant with coloured zirconia']},
+  {id:'brazalete-color', cat:'Pulseras', img:'img/p/brazalete-rosa.jpg', es:['Brazalete circonitas de colores','Rígido y finísimo, para combinar'], en:['Coloured zirconia bangle','Slim and rigid, made to stack']},
+  {id:'anillo-flor', cat:'Anillos', price:14.99, img:'img/p/anillo-flor-perla.jpg', es:['Anillo flor con perla','Delicado y femenino, con perla central'], en:['Pearl flower ring','Delicate and feminine, with a centre pearl'], tag:['2 por 20 €','2 for €20']},
+  {id:'pend-flores', cat:'Pendientes', img:'img/p/pendientes-flores.jpg', es:['Pendientes largos de flores','Para bodas, comuniones y ocasiones especiales'], en:['Flower drop earrings','For weddings and special occasions']},
+  {id:'collar-estrellas', cat:'Collares', img:'img/p/collar-estrellas.jpg', es:['Collar en Y con estrellas','Largo y fino, estiliza el escote'], en:['Star lariat necklace','Long and fine, elongates the neckline']},
+  {id:'pulsera-eslabones', cat:'Pulseras', img:'img/p/pulsera-eslabones.jpg', es:['Pulsera de eslabones','Cadena con volumen, también para charms'], en:['Chain link bracelet','Chunky chain, also for charms']},
+  {id:'anillo-nudo', cat:'Anillos', price:14.99, img:'img/p/anillo-nudo.jpg', es:['Anillo nudo','Dos aros entrelazados: unión y amistad'], en:['Knot ring','Two intertwined bands: love and friendship'], tag:['2 por 20 €','2 for €20']},
+  {id:'pend-gota', cat:'Pendientes', img:'img/p/pendientes-media-luna.jpg', es:['Aros gota','Forma orgánica y brillo espejo'], en:['Teardrop hoops','Organic shape, mirror shine']},
+  {id:'collar-circulo', cat:'Collares', img:'img/p/collar-circulo.jpg', es:['Collar círculo','Minimalista, para llevar a diario'], en:['Circle necklace','Minimal, for everyday wear']},
+  {id:'brazalete-piedra', cat:'Pulseras', img:'img/p/brazalete-ojo-tigre.jpg', es:['Brazalete con piedra','Abierto, con piedra de color miel'], en:['Stone cuff bracelet','Open cuff with a honey-tone stone']}
+];
+const CATS = {Todas:'All', Pendientes:'Earrings', Collares:'Necklaces', Pulseras:'Bracelets', Anillos:'Rings'};
+
+const EN = {
+  n1:'Offers', n6:'Help me choose', n2:'Jewellery', n3:'Quality', n4:'Charms', n5:'Visit us',
+  h0:'Buy 3, pay for 2 in store', h1:'Designs you', h2:'will love',
+  h3:'316L stainless steel jewellery with PVD plating in the heart of Motril. Pick yours here, get the price instantly on WhatsApp and try it on in store.',
+  h4:'See jewellery and prices', h5:'Get directions', h6:'4.9 on Google', h7:'Water resistant', h8:'316L steel with PVD',
+  p0:'In-store offers', p1:'Come in to Calle Milanesa 9 or reserve on WhatsApp.', p2:'Buy 3, pay for 2', p3:'Mix earrings, necklaces, bracelets and rings. The third piece is free.', p4:'Ask in store which pieces are included.',
+  p5:'Rings to stack', p9:'€14.99', r9:'4.9', p6:'2 for €20', p7:'3 for €30', p8:'Single ring price: €14.99.',
+  s0:'Jewellery and prices', s1:'Tap the piece you like: our WhatsApp sends you the price and photos instantly. And if you’d like something more personal, the owner will help you.',
+  c0:'It’s that easy', c1:'Choose', c2:'Browse the jewellery and pick your favourites.', c3:'Message us on WhatsApp', c4:'Our assistant shows you styles and prices instantly, with no obligation and without having to talk to anyone. Prefer a chat? The owner will help you personally.', c5:'Come to the shop', c6:'Try it on at Calle Milanesa 9 and take it home with the current offer.',
+  q0:'High-end watchmaking technology, in your everyday jewellery', q1:'Not all gold jewellery is the same. Ordinary costume jewellery is cheap metal with a thin layer of colour that wears off. We only work with 316L steel with PVD plating, materials used in medical instruments and high-end watches.', q2:'316L is the steel used for medical instruments and piercings. It doesn’t rust, doesn’t stain your skin and suits most sensitive skin.', q3:'PVD plating, not ordinary plating', q4:'The colour is deposited in a vacuum, atom by atom, and bonds to the steel. It’s the same process used by high-end watches: the gold withstands daily wear and doesn’t peel.', q5:'Made for real life', q6:'Sea, pool, shower, sweat or perfume. Wear them all day without taking them off.',
+  w0:'Made to live with you', w1:'No need to take it off to shower or swim. 316L steel with PVD plating is made for real everyday life.', w2:'Won’t turn green or black', w3:'Handles water, sweat and perfume', w4:'Gold or silver shine that lasts', w5:'Choose my jewellery',
+  k0:'Create your charm piece', k1:'Every charm holds a memory, a symbol or a special moment. Pick your favourites and build a necklace or bracelet nobody else has.', k2:'Come to the shop and we’ll help you combine them, or send us a photo of your idea.', k3:'Design mine on WhatsApp',
+  l0:'Inside the shop', l1:'Jewellery, sunglasses and gifts in central Motril.', l2:'Shine in silver', l3:'Bold bangles', l4:'Inside the shop', l5:'Everything on display to try on',
+  r0:'out of 5 on Google, 13 reviews', r1:'We take our time to help you find the perfect piece or gift.', r2:'Read the reviews',
+  v0:'See you in Motril', v1:'Come and try on the jewellery and take home today’s offer.', v2:'Address', v3:'Phone and WhatsApp', v4:'Opening hours', v5:'Get directions', v6:'Message us',
+  b0:'My reservation', b3:'When will you collect it?', b4:'Your name (to set it aside)', pb1:'I want my 3-for-2', pb2:'See ring styles', pk1:'Web exclusive:', pk2:'say you found us online and get a little gift with your purchase.', z0:'Your perfect piece in 30 seconds', z1:'Answer 3 questions and open our WhatsApp. An assistant instantly shows you the pieces that suit you, with photos and prices. Want something more personal or have a question? The owner will help you in the same chat.', z2:'Who is it for?', z3:'What are you looking for?', z4:'What’s your budget?', z5:'Get my selection on WhatsApp', u1:'Need help choosing?', u2:'Message us and we’ll send photos and prices.', m1:'WhatsApp', m2:'Directions', b1:'Reserve on WhatsApp', b2:'We keep it for you at Calle Milanesa 9. You pay in store.', e0:'Find your style', e1:'Gold or silver?', e2:'Every piece comes in both versions, in 316L steel with PVD plating. Tell us which is yours and we’ll show you the styles on WhatsApp.', e3:'Gold', e4:'Warm and radiant. Made to shine.', e5:'See gold pieces', e6:'Silver', e7:'Clean and modern. For every day.', e8:'See silver pieces', z6:'Gold or silver?', z8:'First, our AI-powered virtual assistant replies: it shows you options, photos and prices instantly. If you want something more personal, the owner continues the conversation with you.', z7:'Personal advice', s2:'This is just a selection. There are many more styles in store.', s3:'Looking for something specific? Message us', q9:'316L steel and PVD specialists', q10:'316L steel with gold PVD plating', q11:'Surgical-grade steel', t0:'Ordinary costume jewellery', t1:'Our jewellery', t2:'Material', t3:'Brass or cheap alloys', t4:'Surgical-grade 316L steel', t5:'Gold colour', t6:'Thin plating that peels', t7:'High-resistance PVD plating', t8:'With water and sweat', t9:'Darkens or turns green', t10:'Looks like day one', t11:'Sensitive skin', t12:'Can irritate or leave marks', t13:'Suitable for most skin types', t14:'Day to day', t15:'Take it off for everything', t16:'Put it on and forget it', t17:'4.9 stars on Google', t18:'Real shop in Motril', t19:'Personal advice', t20:'Questions about skin or water? Ask us'
+};
+const WEB_PERK = false; /* false = quitar el "detalle exclusivo web" */
+const MSG = {
+  es:{wam:'¡Hola! Vengo de la web de Milano Jewelry. ¿Me ayudáis a elegir una joya?', pr1:'¡Hola! Vengo de la web y quiero aprovechar el 2+1. ¿Qué me recomendáis?', pr2:'¡Hola! Vengo de la web. Me interesan los anillos a 14,99 € (2 por 20 € o 3 por 30 €). ¿Me mandáis fotos de los modelos?', k3m:'¡Hola! Vengo de la web y quiero crear mi joya de charms. ¿Me ayudáis?', v6m:'¡Hola! Vengo de la web y tengo una pregunta:', res:'¡Hola! Vengo de la web y quiero reservar:', ask:'¿Me lo apartáis para recogerlo en la tienda?', name:'A nombre de', come:'Me paso', quiz:(w,q,c,pr)=>'¡Hola! Vengo de la web. Busco '+q+' '+w+', '+c+'. Me interesa '+pr+'. ¿Me enseñáis opciones con fotos y precio?', perk:'(Vengo por el detalle exclusivo web)', st1:'¡Hola! Vengo de la web. Me encanta el dorado: ¿me enseñáis vuestras joyas en dorado con precios?', st2:'¡Hola! Vengo de la web. Me encanta el plateado: ¿me enseñáis vuestras joyas en plateado con precios?', s3m:'¡Hola! Vengo de la web. Estoy buscando algo concreto:', cal:'¡Hola! Vengo de la web. Tengo una duda sobre el material (piel sensible, agua...):', prod:(n,p)=>'¡Hola! Vengo de la web y me interesa «'+n+'»'+(p?' ('+p+')':'')+'. ¿Me decís el precio y me mandáis más fotos? ¿Lo tenéis en dorado y en plateado?', prodR:(n,p)=>'¡Hola! Vengo de la web y me interesa el «'+n+'» ('+p+'). ¿Me mandáis más fotos? Quiero aprovechar la promo de 2 por 20 €.'},
+  en:{wam:'Hi! I found you on the Milano Jewelry website. Could you help me choose a piece?', pr1:'Hi! I found you on your website and I’d like the 3-for-2 offer. What do you recommend?', pr2:'Hi! I found you on your website. I’m interested in the €14.99 rings (2 for €20 or 3 for €30). Could you send me photos?', k3m:'Hi! I found you on your website and I’d like to create a charm piece. Can you help?', v6m:'Hi! I found you on your website and I have a question:', res:'Hi! I found you on your website and I’d like to reserve:', ask:'Could you set it aside for me to collect in store?', name:'Name:', come:'I’ll come by', quiz:(w,q,c,pr)=>'Hi! I found you on your website. I’m looking for '+q+' '+w+', '+c+'. I’m interested in '+pr+'. Could you show me some options with photos and prices?', perk:'(I’m here for the web-exclusive gift)', st1:'Hi! I found you on your website. I love gold: could you show me your gold pieces with prices?', st2:'Hi! I found you on your website. I love silver: could you show me your silver pieces with prices?', s3m:'Hi! I found you on your website. I’m looking for something specific:', cal:'Hi! I found you on your website. I have a question about the material (sensitive skin, water...):', prod:(n,p)=>'Hi! I found you on your website and I’m interested in the “'+n+'”'+(p?' ('+p+')':'')+'. Could you tell me the price and send more photos? Do you have it in gold and silver?', prodR:(n,p)=>'Hi! I found you on your website and I’m interested in the “'+n+'” ('+p+'). Could you send more photos? I’d like the 2 for €20 offer.'}
+};
+const QZ = {
+  who:[['para mí','for myself','Para mí','For me'],['para regalar','as a gift','Para regalar','A gift']],
+  what:[['pendientes','earrings','Pendientes','Earrings'],['un collar','a necklace','Collar','Necklace'],['una pulsera','a bracelet','Pulsera','Bracelet'],['anillos','rings','Anillos','Rings'],['una joya de charms','a charm piece','Charms','Charms'],['algo bonito','something special','Sorpréndeme','Surprise me']],
+  when:[['hoy','today','Hoy','Today'],['mañana','tomorrow','Mañana','Tomorrow'],['esta semana','this week','Esta semana','This week']],
+  budget:[['hasta 15 €','up to €15','Hasta 15 €','Up to €15'],['15 a 30 €','€15 to €30','15–30 €','€15–30'],['más de 30 €','over €30','Más de 30 €','Over €30']],
+  color:[['en dorado','in gold','Dorado','Gold'],['en plateado','in silver','Plateado','Silver'],['en dorado o plateado','in gold or silver','Los dos','Both']]
+};
+const TIPS = {
+  es:[['Te recomendamos:','anillos a 14,99 €, y si te llevas 2 te salen a 20 € (3 por 30 €).','la promo de anillos 2 por 20 €'],
+      ['Te recomendamos:','anillos desde 14,99 €, o combinar con el 2+1 para que la tercera joya te salga gratis.','los anillos a 14,99 € y el 2+1'],
+      ['Ideal para regalar:','con el 2+1 te llevas 3 joyas y pagas 2. Una para regalar... y otra para ti.','el 2+1 para regalar'],
+      ['Te recomendamos:','el 2+1. Combina pendientes, collar o pulsera y la tercera joya te sale gratis.','la promo 2+1']],
+  en:[['Our pick for you:','rings at €14.99, or 2 for €20 (3 for €30).','the 2-for-€20 ring offer'],
+      ['Our pick for you:','rings from €14.99, or mix with the 3-for-2 so the third piece is free.','the €14.99 rings and the 3-for-2'],
+      ['Perfect for gifts:','with the 3-for-2 you take 3 pieces and pay for 2. One to give... and one for you.','the 3-for-2 for gifts'],
+      ['Our pick for you:','the 3-for-2. Mix earrings, necklace or bracelet and the third piece is free.','the 3-for-2 offer']]
+};
+const sel = {who:0, what:5, color:2};
+let bagWhen = 0;
+const UI = {
+  es:{add:'+ Añadir a mi reserva', askBtn:'Precio y fotos al momento', askBtnR:'Fotos y reserva al momento', wap:'Precio por WhatsApp', tones:'Dorado y plateado', instore:'Precio en tienda', added:'Añadido a tu reserva', empty:'Tu reserva está vacía.<br>Añade las joyas que te gusten.', minus:'Quitar uno', plus:'Añadir uno', hint3:'Con 3 joyas entras en el 2+1 gratis.', hintn:n=>'Te falta '+n+' para el 2+1 gratis.', closed:'Cerrado', openNow:c=>'Abierto ahora · cierra a las '+c, opensAt:(d,h)=>'Cerrado · abre '+d+' a las '+h, today:'hoy', tomorrow:'mañana', days:['el domingo','el lunes','el martes','el miércoles','el jueves','el viernes','el sábado'], preview:'Mensaje que se enviará:', lang:'EN', langLabel:'Change language to English'},
+  en:{add:'+ Add to reservation', askBtn:'Instant price and photos', askBtnR:'Instant photos and reservation', wap:'Price on WhatsApp', tones:'Gold and silver', instore:'Price in store', added:'Added to your reservation', empty:'Your reservation is empty.<br>Add the pieces you like.', minus:'Remove one', plus:'Add one', hint3:'With 3 pieces you get the 3-for-2 offer.', hintn:n=>'Add '+n+' more for the 3-for-2 offer.', closed:'Closed', openNow:c=>'Open now · closes at '+c, opensAt:(d,h)=>'Closed · opens '+d+' at '+h, today:'today', tomorrow:'tomorrow', days:['on Sunday','on Monday','on Tuesday','on Wednesday','on Thursday','on Friday','on Saturday'], preview:'Message to be sent:', lang:'ES', langLabel:'Cambiar idioma a español'}
+};
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let lang = 'es', cat = 'Todas', bag = {};
+lang = (navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : 'en';
+try { bag = JSON.parse(localStorage.getItem('milano-bag') || '{}') || {}; lang = localStorage.getItem('milano-lang') || lang; } catch (e) {}
+if (lang !== 'en') lang = 'es';
+
+const money = n => lang === 'es' ? n.toFixed(2).replace('.', ',') + ' €' : '€' + n.toFixed(2);
+const waUrl = msg => 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg);
+const t = () => UI[lang];
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-t]').forEach(el => {
+    if (!el.dataset.es) el.dataset.es = el.textContent;
+    el.textContent = lang === 'en' ? (EN[el.dataset.t] || el.dataset.es) : el.dataset.es;
+  });
+  document.querySelectorAll('.wa-link').forEach(a => { a.href = waUrl(MSG[lang][a.dataset.msg]); });
+  $('#lang').textContent = t().lang; $('#lang').setAttribute('aria-label', t().langLabel);
+  $('#hours').innerHTML = HORARIO.map(h => '<span>' + (lang === 'es' ? h[1] : h[2]) + '</span><span>' + (h[3] || t().closed) + '</span>').join('');
+  $('#tape').innerHTML = Array(2).fill((lang === 'es' ? ['Acero 316L','Especialistas en PVD','Resistente al agua','2+1 gratis','Anillos desde 14,99 €','Calle Milanesa 9, Motril'] : ['316L steel','PVD specialists','Water resistant','Buy 3, pay 2','Rings from €14.99','Calle Milanesa 9, Motril']).map(x => '<span>' + x + '</span>').join('')).join('');
+  chips(); grid(); renderBag(); quiz(); openStatus();
+}
+function quiz() {
+  document.querySelectorAll('.qbox [data-q]').forEach(box => {
+    const k = box.dataset.q;
+    box.innerHTML = QZ[k].map((o, i) => '<button class="chip" aria-pressed="' + (i === sel[k]) + '" data-i="' + i + '">' + o[lang === 'es' ? 2 : 3] + '</button>').join('');
+  });
+  const L = lang === 'es' ? 0 : 1;
+  const tip = sel.what === 3 ? 0 : (sel.who === 1 ? 2 : 3);
+  const T = TIPS[lang][tip];
+  $('#qtip').innerHTML = '<b>' + esc(T[0]) + '</b> ' + esc(T[1]);
+  const msg = MSG[lang].quiz(QZ.who[sel.who][L], QZ.what[sel.what][L], QZ.color[sel.color][L], T[2]) + (WEB_PERK ? '\n' + MSG[lang].perk : '');
+  $('#qout').textContent = t().preview + '\n“' + msg + '”';
+  $('#qsend').href = waUrl(msg);
+}
+const OPEN = [[], [[10, 13.5]], [[10, 13.5], [17, 20.5]], [[10, 13.5], [17, 20.5]], [[10, 13.5], [17, 20.5]], [[10, 13.5], [17, 20.5]], [[10, 14]]];
+const hh = x => Math.floor(x) + ':' + (x % 1 ? '30' : '00');
+function openStatus() {
+  let d, h;
+  try { const f = new Intl.DateTimeFormat('en-GB', {timeZone: 'Europe/Madrid', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23'}).formatToParts(new Date()); const g = k => f.find(x => x.type === k).value; d = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')); h = +g('hour') + g('minute') / 60; } catch (e) { const n = new Date(); d = n.getDay(); h = n.getHours() + n.getMinutes() / 60; }
+  let txt, open = false;
+  const cur = OPEN[d].find(r => h >= r[0] && h < r[1]);
+  if (cur) { open = true; txt = t().openNow(hh(cur[1])); }
+  else {
+    const later = OPEN[d].find(r => r[0] > h);
+    if (later) txt = t().opensAt(t().today, hh(later[0]));
+    else for (let i = 1; i < 8; i++) { const dd = (d + i) % 7; if (OPEN[dd].length) { txt = t().opensAt(i === 1 ? t().tomorrow : t().days[dd], hh(OPEN[dd][0][0])); break; } }
+  }
+  document.querySelectorAll('.open').forEach(el => { el.classList.toggle('closed', !open); el.querySelector('span').textContent = txt; });
+}
+function chips() {
+  $('#chips').innerHTML = Object.keys(CATS).map(c => '<button class="chip" aria-pressed="' + (c === cat) + '" data-c="' + c + '">' + (lang === 'es' ? c : CATS[c]) + '</button>').join('');
+}
+const WAI = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3a.4.4 0 000-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.2c0-.1-.2-.2-.5-.3z"/></svg>';
+function grid() {
+  const list = P.filter(p => cat === 'Todas' || p.cat === cat);
+  $('#grid').innerHTML = list.map((p, i) => {
+    const [name, d] = p[lang], tag = p.tag ? p.tag[lang === 'es' ? 0 : 1] : '';
+    const msg = p.price ? MSG[lang].prodR(name, money(p.price)) : MSG[lang].prod(name, '');
+    return '<article class="prod" style="animation-delay:' + (i * 50) + 'ms">' +
+      '<div class="ph pw"><img loading="lazy" src="' + p.img + '" alt="' + esc(name) + '" width="584" height="584">' +
+      (tag ? '<span class="tag">' + esc(tag) + '</span>' : '') +
+      '<button class="add" data-id="' + p.id + '" aria-label="' + t().add + '" title="' + t().add + '">+</button></div>' +
+      '<div><p style="font-size:13px">' + esc(lang === 'es' ? p.cat : CATS[p.cat]) + '</p><h3>' + esc(name) + '</h3><p>' + esc(d) + '</p>' +
+      '<p class="tones"><i class="g"></i><i class="s"></i>' + t().tones + '</p></div>' +
+      '<div class="pr">' + (p.price ? '<span class="price">' + money(p.price) + '</span>' : '<span class="wap">' + t().wap + '</span>') + '</div>' +
+      '<a class="ask" href="' + waUrl(msg) + '" target="_blank" rel="noopener">' + WAI + (p.price ? t().askBtnR : t().askBtn) + '</a></article>';
+  }).join('');
+}
+function save() { try { localStorage.setItem('milano-bag', JSON.stringify(bag)); localStorage.setItem('milano-lang', lang); } catch (e) {} }
+function renderBag() {
+  const ids = Object.keys(bag).filter(id => bag[id] > 0 && P.find(p => p.id === id));
+  const n = ids.reduce((s, id) => s + bag[id], 0);
+  $('#count').textContent = n;
+  $('#items').innerHTML = ids.length ? ids.map(id => {
+    const p = P.find(x => x.id === id);
+    return '<div class="it"><img src="' + p.img + '" alt=""><div><b>' + esc(p[lang][0]) + '</b><small style="color:var(--mute)">' + (p.price ? money(p.price) : t().instore) + '</small></div>' +
+      '<div class="qty"><button data-q="-1" data-id="' + id + '" aria-label="' + t().minus + '">−</button><span>' + bag[id] + '</span><button data-q="1" data-id="' + id + '" aria-label="' + t().plus + '">+</button></div></div>';
+  }).join('') : '<p class="empty">' + t().empty + '</p>';
+  $('#promoHint').textContent = !n ? '' : n % 3 === 0 ? t().hint3 : t().hintn(3 - n % 3);
+  const lines = ids.map(id => '• ' + bag[id] + ' x ' + P.find(x => x.id === id)[lang][0]);
+  const sb = $('#send');
+  const nm = ($('#bagName') && $('#bagName').value.trim()) || '';
+  $('#bagWhen').innerHTML = QZ.when.map((w, i) => '<button class="chip" aria-pressed="' + (i === bagWhen) + '" data-w="' + i + '">' + w[lang === 'es' ? 2 : 3] + '</button>').join('');
+  sb.href = ids.length ? waUrl(MSG[lang].res + '\n' + lines.join('\n') + '\n\n' + MSG[lang].come + ' ' + QZ.when[bagWhen][lang === 'es' ? 0 : 1] + '.' + (nm ? ' ' + MSG[lang].name + ' ' + nm + '.' : '') + ' ' + MSG[lang].ask + (WEB_PERK ? '\n' + MSG[lang].perk : '')) : '#';
+  sb.style.opacity = ids.length ? 1 : .5;
+  sb.setAttribute('aria-disabled', !ids.length);
+}
+function toast(x) { const el = $('#toast'); el.textContent = x; el.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove('on'), 2200); }
+function openBag(on) { $('#bag').classList.toggle('on', on); $('#veil').classList.toggle('on', on); $('#bag').setAttribute('aria-hidden', !on); if (on) $('#closeBag').focus(); }
+
+$('.qbox').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; sel[b.parentElement.dataset.q] = +b.dataset.i; quiz(); });
+$('#bagWhen').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; bagWhen = +b.dataset.w; renderBag(); });
+$('#bagName').addEventListener('input', renderBag);
+if (!WEB_PERK) $('#perk').remove();
+setInterval(openStatus, 60000);
+$('#lang').addEventListener('click', () => { lang = lang === 'es' ? 'en' : 'es'; save(); applyLang(); });
+document.querySelectorAll('a[data-cat]').forEach(a => a.addEventListener('click', () => { cat = a.dataset.cat; chips(); grid(); }));
+$('#chips').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; cat = b.dataset.c; chips(); grid(); });
+$('#grid').addEventListener('click', e => {
+  const b = e.target.closest('.add'); if (!b) return;
+  bag[b.dataset.id] = (bag[b.dataset.id] || 0) + 1; save(); renderBag();
+  const c = $('#count'); c.classList.remove('bump'); void c.offsetWidth; c.classList.add('bump');
+  toast(t().added);
+});
+$('#items').addEventListener('click', e => {
+  const b = e.target.closest('[data-q]'); if (!b) return;
+  bag[b.dataset.id] = Math.max(0, (bag[b.dataset.id] || 0) + Number(b.dataset.q)); save(); renderBag();
+});
+$('#send').addEventListener('click', e => { if (!Object.keys(bag).some(id => bag[id] > 0)) e.preventDefault(); });
+$('#bagBtn').addEventListener('click', () => openBag(true));
+$('#closeBag').addEventListener('click', () => openBag(false));
+$('#veil').addEventListener('click', () => openBag(false));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') openBag(false); });
+$('#menuBtn').addEventListener('click', () => { const o = $('#nav').classList.toggle('open'); $('#menuBtn').setAttribute('aria-expanded', o); });
+$('#nav').addEventListener('click', e => { if (e.target.closest('a')) { $('#nav').classList.remove('open'); $('#menuBtn').setAttribute('aria-expanded', false); } });
+$('#year').textContent = new Date().getFullYear();
+
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), {threshold: .12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const par = [...document.querySelectorAll('[data-par]')];
+let ticking = false;
+function onScroll() {
+  $('#top').classList.toggle('scrolled', scrollY > 10);
+  if (still || ticking) return;
+  ticking = true;
+  requestAnimationFrame(() => {
+    par.forEach(img => { const r = img.parentElement.getBoundingClientRect(); const k = Math.max(-1, Math.min(1, (r.top + r.height / 2 - innerHeight / 2) / innerHeight)); img.style.transform = 'translateY(' + (-7.5 - k * 7) + '%)'; });
+    ticking = false;
+  });
+}
+addEventListener('scroll', onScroll, {passive: true});
+applyLang(); onScroll();
+}
+</script>
+</body>
+</html>
