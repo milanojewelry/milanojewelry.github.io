@@ -12,9 +12,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#FBF5F2,#1B1312);--soft:light-dark(#F4E4DF,#2A1E1C);--rose:light-dark(#E7C6BE,#4A302C);
---ink:light-dark(#2E2220,#F5E9E5);--mute:light-dark(#6B5450,#CDB7B1);--wine:light-dark(#7A3B37,#E9A79D);
---wine-ink:light-dark(#FFFFFF,#1B1312);--line:light-dark(#E8D6D0,#3B2B28);--card:light-dark(#FFFFFF,#241A18);
+--bg:light-dark(#FCF4F0,#1C1311);--soft:light-dark(#F5DDD3,#2C1E1A);--rose:light-dark(#E9C0B1,#4D3129);
+--ink:light-dark(#3A2621,#F7E8E2);--mute:light-dark(#75574E,#D2B6AC);--wine:light-dark(#94523F,#EDB09C);
+--wine-ink:light-dark(#FFFFFF,#1C1311);--line:light-dark(#EED6CC,#3D2A25);--card:light-dark(#FFFFFF,#241A18);
 --serif:'Cormorant Garamond',Georgia,serif;--sans:Jost,system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -37,7 +37,7 @@ header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 8
 header.scrolled{border-color:var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;max-width:1240px;margin:0 auto}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
-.seal{width:46px;height:46px;border-radius:50%;background:#D4A39A;color:#fff;display:grid;place-items:center;font:italic 500 21px var(--serif);flex:none}
+.seal{width:46px;height:46px;border-radius:50%;background:#D7A593;color:#fff;display:grid;place-items:center;font:italic 500 21px var(--serif);flex:none}
 .logo b{font:500 26px var(--serif)}
 nav.main{display:flex;gap:28px;font-size:15px}
 nav.main a{text-decoration:none;position:relative}
@@ -64,10 +64,10 @@ nav.main a:hover::after{right:0}
 .where{display:flex;align-items:center;gap:8px;margin-bottom:22px;font-size:15px;color:var(--mute);animation:fade 1s .2s both}
 .arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px 24px 24px;overflow:hidden;background:var(--rose);animation:fade 1.2s .2s both}
 .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;animation:kb 18s ease-in-out infinite alternate}
-.badge{position:absolute;left:-28px;bottom:48px;background:var(--card);padding:16px 20px;border-radius:18px;box-shadow:0 18px 40px -18px rgba(60,20,20,.35);display:flex;gap:12px;align-items:center;animation:float 6s ease-in-out infinite}
+.badge{position:absolute;left:-28px;bottom:48px;background:var(--card);padding:16px 20px;border-radius:18px;box-shadow:0 18px 40px -18px rgba(90,40,28,.30);display:flex;gap:12px;align-items:center;animation:float 6s ease-in-out infinite}
 .badge b{font:500 22px var(--serif);display:block;line-height:1.1}
 .badge small{font-size:13px;color:var(--mute)}
-.spark{position:absolute;color:#C99A6B;animation:tw 3.2s ease-in-out infinite}
+.spark{position:absolute;color:#C08467;animation:tw 3.2s ease-in-out infinite}
 @keyframes rise{from{transform:translateY(105%)}}
 @keyframes fade{from{opacity:0;transform:translateY(18px)}}
 @keyframes kb{to{transform:scale(1.12)}}
@@ -236,7 +236,7 @@ aside.bag.on{transform:none}
 .hero .chipline{display:inline-flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 8px;font-size:14px;margin-bottom:22px;text-decoration:none;animation:fade 1s .2s both}
 .hero .chipline b{background:var(--wine);color:var(--wine-ink);border-radius:999px;padding:3px 10px;font-weight:600}
 
-.ph.pw{background:#F6F1EE}
+.ph.pw{background:#F8EEEA}
 .ph.pw img{object-fit:contain;mix-blend-mode:multiply;padding:7%}
 .ph.pw .add{left:auto;right:12px;top:12px;bottom:auto;width:42px;min-height:42px;padding:0;transform:none;font:300 24px/1 var(--sans);background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:0 4px 14px rgba(46,34,32,.08)}
 .ph.pw .add:hover{background:var(--ink);color:var(--bg)}
@@ -258,7 +258,7 @@ aside.bag.on{transform:none}
 .duo figcaption{position:absolute;inset:auto 0 0 0;padding:32px;background:linear-gradient(transparent,rgba(30,14,13,.78));color:#fff;display:grid;gap:4px;justify-items:start}
 .duo h3{font-size:clamp(34px,4vw,52px);color:#fff}
 .duo figcaption p{color:rgba(255,255,255,.88)}
-.duo .btn{border-color:#fff;color:#fff;margin-top:14px}.duo .btn:hover{background:#fff;color:#2E2220}
+.duo .btn{border-color:#fff;color:#fff;margin-top:14px}.duo .btn:hover{background:#fff;color:#3A2621}
 .eyebrow{font:500 13px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--wine);margin-bottom:16px}
 .auth{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center;margin-bottom:56px}
 .auth h2{font-size:clamp(36px,5vw,58px)}
@@ -321,7 +321,7 @@ aside.bag.on{transform:none}
     </div>
     <div style="position:relative">
       <div class="arch"><img src="img/modelo-rojo.jpg" alt="Modelo con pendientes largos, collar, anillos y pulseras dorados" width="810" height="1080"></div>
-      <div class="badge"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#7A3B37" stroke-width="1.4" aria-hidden="true"><path d="M12 3c3 4 6 7.5 6 11a6 6 0 01-12 0c0-3.5 3-7 6-11z"/></svg><div><b data-t="h7">Resistente al agua</b><small data-t="h8">Acero 316L con PVD</small></div></div>
+      <div class="badge"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#94523F" stroke-width="1.4" aria-hidden="true"><path d="M12 3c3 4 6 7.5 6 11a6 6 0 01-12 0c0-3.5 3-7 6-11z"/></svg><div><b data-t="h7">Resistente al agua</b><small data-t="h8">Acero 316L con PVD</small></div></div>
       <svg class="spark" style="top:8%;left:-4%" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.5 9.5L24 12l-9.5 2.5L12 24l-2.5-9.5L0 12l9.5-2.5z"/></svg>
       <svg class="spark" style="top:30%;right:-3%;animation-delay:1.1s" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.5 9.5L24 12l-9.5 2.5L12 24l-2.5-9.5L0 12l9.5-2.5z"/></svg>
       <svg class="spark" style="bottom:6%;right:12%;animation-delay:2s" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.5 9.5L24 12l-9.5 2.5L12 24l-2.5-9.5L0 12l9.5-2.5z"/></svg>
